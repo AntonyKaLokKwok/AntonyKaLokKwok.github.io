@@ -56,26 +56,26 @@ My academic background includes an **M.S. in Economics from Tufts University (Ma
 
 ## Research Interests
 
-Urban and Housing Economics; Affordable Housing Policy; Spatial and Applied Econometrics; Transportation Accessibility and Equity; Spatial and Socioeconomic Inequality; Urban Informatics and Computational Urban Analytics; Environmental Justice and Health Policy; Economics of Education and Labor Economics; Food Policy and Accessibility.
+Urban and Housing Economics; Affordable Housing Policy; Applied Microeconomics; Econometrics and Causal Inference; Spatial Econometrics and Statistics; Macroeconomic Modeling and Dynamic General Equilibrium; GIS and Spatial Analysis; Transportation Accessibility and Equity; Spatial and Socioeconomic Inequality; Labor and Education Economics; Gender and Income Inequality; Development Economics; Urban Informatics and Computational Urban Analytics; Environmental Justice and Health Policy; Food Policy and Accessibility.
 
 ## Research Experience
 
-### Graduate Research Assistant — Professor Shomon Shamsuddin
-
-*Tufts University · September 2025–present*
-
-- Investigate Low-Income Housing Tax Credit (LIHTC) development, housing affordability, neighborhood change, and community health using HUD LIHTC records, ACS, CDC PLACES, HUD-USPS vacancy data, and spatial datasets.
-- Construct and harmonize census-tract-level datasets to support housing policy evaluation, including staggered difference-in-differences, event-study, boundary-based, and spatial econometric research designs.
-- Contribute to research on Medicaid expansion, housing stability, and financial security through empirical research design, data preparation, literature review, and statistical analysis.
-
 ### Graduate Research Assistant — Professor Justin Hollander
 
-*Tufts University · Fall 2025*
+*Tufts University · Fall 2025–Present*
 
 - Investigate digital urban inequality and the spatial distribution of geographic information in Wikipedia, examining how population and geographic characteristics relate to the representation of cities and other places.
 - Analyze a dataset of 1,660,911 Wikipedia pages, filtered to 62,789 geographic entities using Wikidata classifications, including cities, towns, villages, human settlements, and administrative regions.
 - Develop reproducible R workflows for large-scale data cleaning, geographic classification, population-data integration, descriptive statistics, and correlation analysis.
 - Examine variation in article coverage, information depth, population, and geographic representation across settlements and regions.
+
+### Graduate Research Assistant — Professor Shomon Shamsuddin
+
+*Tufts University · Fall 2025*
+
+- Investigated Low-Income Housing Tax Credit (LIHTC) development, housing affordability, neighborhood change, and community health using HUD LIHTC records, ACS, CDC PLACES, HUD-USPS vacancy data, and spatial datasets.
+- Constructed and harmonized census-tract-level datasets to support housing policy evaluation, including staggered difference-in-differences, event-study, boundary-based, and spatial econometric research designs.
+- Contributed to research on Medicaid expansion, housing stability, and financial security through empirical research design, data preparation, literature review, and statistical analysis.
 
 ## Research in Progress
 
