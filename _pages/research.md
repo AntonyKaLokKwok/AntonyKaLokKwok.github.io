@@ -70,7 +70,7 @@ Urban and Housing Economics; Affordable Housing Policy; Spatial and Applied Econ
 
 ### Graduate Research Assistant — Professor Justin Hollander
 
-*Tufts University · September 2025–present*
+*Tufts University · Fall 2025*
 
 - Investigate digital urban inequality and the spatial distribution of geographic information in Wikipedia, examining how population and geographic characteristics relate to the representation of cities and other places.
 - Analyze a dataset of 1,660,911 Wikipedia pages, filtered to 62,789 geographic entities using Wikidata classifications, including cities, towns, villages, human settlements, and administrative regions.
@@ -79,7 +79,7 @@ Urban and Housing Economics; Affordable Housing Policy; Spatial and Applied Econ
 
 ## Research in Progress
 
-### The Macroeconomic and Spatial Effects of Low-Income Housing Tax Credit Development: A Dynamic General-Equilibrium Framework
+### The Macroeconomic Effects of Low-Income Housing Tax Credit (LIHTC) Development: A Dynamic General-Equilibrium Analysis
 
 *2026–present · Master's Thesis · Advisor: Professor Shomon Shamsuddin*
 
@@ -113,11 +113,11 @@ Coauthor; Professor Justin Hollander designated as primary presenter.
 
 **“Spatial Inequalities in Bluebikes Accessibility: Affordable Housing, Transportation Disadvantage, and Urban Heat in Boston.”**
 
-### American Association of Geographers (AAG) Annual Meeting
+### American Association of Geographers (AAG) Annual Meeting 
 
 *March 20, 2026 · San Francisco, CA · Presented*
 
-**[“Mapping Urban Heat Inequality in Boston: Integrating Affordable Housing, Income, and Bluebikes Access.”](https://antonykalokkwok.github.io/files/AAG%202026%20slides.pdf)**
+**[“Mapping Urban Heat Inequality in Boston: Affordable Housing, Income, and Bluebikes Access”](https://antonykalokkwok.github.io/files/AAG%202026%20slides.pdf)**
 
 ## Research Papers and Applied Projects
 
@@ -131,10 +131,12 @@ Coauthor; Professor Justin Hollander designated as primary presenter.
 - Applied Global and Local Moran’s I to assess spatial clustering and identify vulnerability hotspots.
 - Identified significant positive spatial autocorrelation in the composite vulnerability index (Global Moran’s I = 0.627, z = 9.33, p < 0.001).
 
-### [Spatial Analysis of LIHTC Development, Housing Affordability, and Tract-Level Health in Massachusetts↗](https://storymaps.arcgis.com/stories/9cdf1d44cebd4872a843927d8724f69a)
+### [Spatial Analysis of LIHTC Development, Housing Affordability, and Tract-Level Health in Massachusetts ↗](https://antonykalokkwok.github.io/files/GIS-203%20Spatial%20Statistics.pdf)
 
-*Spring 2026 · GIS 203: Spatial Statistics · Research Paper &  ArcGIS StoryMaps · Tufts University · Instructor: Professor Sumeeta Srinivasan*
-**2026 Tufts GIS Expo — GIS Award Finalist (Advanced StoryMaps)**
+*Spring 2026 · GIS 203: Spatial Statistics · Research Paper & ArcGIS StoryMaps · Tufts University · Instructor: Professor Sumeeta Srinivasan*
+
+**[2026 Tufts GIS Expo — GIS Award Finalist (Advanced StoryMaps) ↗](https://storymaps.arcgis.com/stories/9cdf1d44cebd4872a843927d8724f69a)**
+
 - Integrated HUD LIHTC property-level records, ACS socioeconomic and housing indicators, CDC PLACES health estimates, and Census TIGER/Line boundaries.
 - Applied exploratory spatial data analysis (ESDA), Local Moran’s I (LISA), cross-sectional OLS, residual spatial-autocorrelation tests, and geographically weighted regression (GWR).
 - Found a positive tract-level association between LIHTC concentration and high blood pressure prevalence (β = 0.465, p = 0.0094), alongside substantial geographic heterogeneity.
@@ -143,7 +145,7 @@ Coauthor; Professor Justin Hollander designated as primary presenter.
 - Conducted an exploratory two-way fixed-effects Difference-in-Differences analysis of LIHTC development timing and rent burden, finding no statistically significant post-development change (β = 0.0122, p = 0.413).
 - Results are interpreted as tract-level spatial relationships rather than individual-level causal health effects.
 
-### Bluebikes Access, Affordable Housing, and Heat Inequality in Boston
+### [Bluebikes Access, Affordable Housing, and Heat Inequality in Boston ↗](https://antonykalokkwok.github.io/files/Bluebikes%20Access%2C%20Affordable%20Housing%2C%20and%20Heat%20Inequality%20in%20Boston.pdf)
 
 *Spring 2026 · UEP 173: Transportation Planning · Research Paper · Tufts University · Instructor: Professor Shan Jiang*
 
@@ -163,7 +165,7 @@ Coauthor; Professor Justin Hollander designated as primary presenter.
 - Conducted resident interviews in Cantonese.
 - Contributed to stakeholder engagement, qualitative data collection, policy analysis, and community-centered planning recommendations.
 
-### Mapping Urban Heat Inequality in Boston: Integrating Affordable Housing, Income, and Bluebikes Access
+### [Mapping Urban Heat Inequality in Boston: Integrating Affordable Housing, Income, and Bluebikes Access ↗](https://antonykalokkwok.github.io/files/UEP-237%20Urban%20Analytics%20%26%20Visualization.pdf)
 
 *Fall 2025 · UEP 237: Urban Analytics · Research Paper · Tufts University · Instructor: Professor Shan Jiang · Presented at AAG 2026*
 
